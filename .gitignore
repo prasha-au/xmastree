@@ -1,39 +1,27 @@
-# compiled output
-/node_modules
-/dist
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
 
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-lerna-debug.log*
+# Virtual environment
+.venv/
+venv/
+ENV/
 
-# OS
-.DS_Store
-
-# Tests
-/coverage
-/.nyc_output
-
-# IDEs and editors
-/.idea
-.project
-.classpath
-.c9/
-*.launch
-.settings/
-*.sublime-workspace
-
-# IDE - VSCode
+# IDE
 .vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
+.idea/
+*.sublime-workspace
 
+# OS
+.DS_Store
+Thumbs.db
 
-# Cache folder
-/cache/*
-!/cache/.gitkeep
+# Configuration with secrets
+config.py
